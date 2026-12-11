@@ -14,7 +14,7 @@ pipeline {
                 slackSend(
                     channel: 'C0CP28MSY6S',
                     color: '#439FE0',
-                    message: "🚀 *STARTED:* Job `${env.JOB_NAME}` [#${env.BUILD_NUMBER}] has started.\n<${env.BUILD_URL}|View Build>"
+                    message: "🚀 *STARTED:* Job `${env.JOB_NAME}` [#${env.BUILD_NUMBER}] has started.\n<${env.BUILD_URL}|View Build>.."
                 )
 
                 git branch: 'main',
